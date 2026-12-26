@@ -1,0 +1,218 @@
+/* ===== 梁甘扬的劳动教育课程博客 · 自定义美化样式 ===== */
+
+:root {
+  --lg-green: #3c7a60;
+  --lg-green-dark: #27543f;
+  --lg-gold: #d98a45;
+  --lg-cream: #f6f3ec;
+  --lg-radius: 16px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: 0.015em;
+}
+
+/* 顶部导航：毛玻璃 + 柔和分隔线 */
+#nav {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#page-header.not-top-img #nav,
+#nav.show {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border-bottom: 1px solid rgba(60, 122, 96, 0.12);
+  box-shadow: 0 4px 20px rgba(27, 66, 52, 0.06);
+}
+
+[data-theme="dark"] #page-header.not-top-img #nav,
+[data-theme="dark"] #nav.show {
+  background: rgba(28, 32, 30, 0.9) !important;
+  border-bottom-color: rgba(245, 215, 155, 0.12);
+}
+
+#nav .site-name {
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+#nav .menus_items .menus_item > a.site-page {
+  border-radius: 999px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+#nav .menus_items .menus_item > a.site-page:hover {
+  background: rgba(60, 122, 96, 0.12);
+  color: var(--lg-green) !important;
+}
+
+/* 首页封面：柔和渐变遮罩与标题层次 */
+#page-header.full_page {
+  background-position: center center;
+  background-size: cover;
+}
+
+#page-header.full_page:not(.not-top-img):before {
+  background: linear-gradient(
+    180deg,
+    rgba(18, 48, 37, 0.42) 0%,
+    rgba(18, 48, 37, 0.18) 45%,
+    rgba(18, 48, 37, 0.55) 100%
+  );
+}
+
+#page-header #site-title {
+  font-weight: 700;
+  font-size: 3.1em;
+  letter-spacing: 0.22em;
+  text-shadow: 0 4px 22px rgba(0, 0, 0, 0.35);
+  padding-bottom: 18px;
+  position: relative;
+}
+
+#page-header #site-title:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 76px;
+  height: 3px;
+  transform: translateX(-50%);
+  border-radius: 3px;
+  background: linear-gradient(90deg, transparent, #f5d79b, transparent);
+}
+
+#page-header #site-subtitle {
+  color: #fff3d6;
+  font-size: 1.35em;
+  letter-spacing: 0.16em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+#scroll-down .scroll-down-effects {
+  font-size: 1.4em;
+  opacity: 0.85;
+}
+
+/* 文章卡片：圆角、柔和阴影、悬停微抬升 */
+#recent-posts .recent-post-item {
+  border-radius: var(--lg-radius);
+  box-shadow: 0 8px 28px rgba(27, 66, 52, 0.07);
+  border: 1px solid rgba(60, 122, 96, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+#recent-posts .recent-post-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 38px rgba(27, 66, 52, 0.14);
+  border-color: rgba(60, 122, 96, 0.24);
+}
+
+#recent-posts .post_cover {
+  border-radius: var(--lg-radius) var(--lg-radius) 0 0;
+}
+
+#recent-posts .recent-post-info .article-title {
+  font-weight: 700;
+  font-size: 1.32em;
+  letter-spacing: 0.02em;
+  transition: color 0.25s ease;
+}
+
+#recent-posts .recent-post-info .article-title:hover {
+  color: var(--lg-gold) !important;
+}
+
+#recent-posts .recent-post-info .content {
+  color: #6b7a73;
+  line-height: 1.9;
+}
+
+[data-theme="dark"] #recent-posts .recent-post-item {
+  border-color: rgba(245, 215, 155, 0.1);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+}
+
+/* 侧栏卡片与标签 */
+#aside-content .card-widget {
+  border-radius: var(--lg-radius);
+  box-shadow: 0 6px 22px rgba(27, 66, 52, 0.06);
+  border: 1px solid rgba(60, 122, 96, 0.07);
+}
+
+#aside-content .card-info .avatar-img img {
+  box-shadow: 0 6px 20px rgba(60, 122, 96, 0.2);
+}
+
+/* 正文排版与引用块 */
+#article-container h1,
+#article-container h2,
+#article-container h3 {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+#article-container h2 {
+  padding-left: 14px;
+  border-left: 4px solid var(--lg-green);
+}
+
+#article-container h3 {
+  color: var(--lg-green-dark);
+}
+
+[data-theme="dark"] #article-container h3 {
+  color: #a8d5bc;
+}
+
+#article-container blockquote {
+  border-radius: 0 10px 10px 0;
+  font-style: normal;
+}
+
+/* 分页按钮 */
+#pagination .pagination .page-number,
+#pagination .pagination .extend,
+#pagination .pagination .next,
+#pagination .pagination .prev {
+  border-radius: 10px;
+  border: 1px solid rgba(60, 122, 96, 0.15);
+}
+
+/* 页脚 */
+#footer:before {
+  background: linear-gradient(90deg, transparent, rgba(60, 122, 96, 0.35), transparent);
+}
+
+#footer .footer-banner-link {
+  color: var(--lg-gold);
+}
+
+/* 移动端优化 */
+@media screen and (max-width: 768px) {
+  #page-header #site-title {
+    font-size: 2.1em;
+    letter-spacing: 0.14em;
+  }
+
+  #page-header #site-subtitle {
+    font-size: 1.05em;
+  }
+
+  #recent-posts .recent-post-item {
+    border-radius: 12px;
+  }
+
+  #recent-posts .post_cover {
+    border-radius: 12px 12px 0 0;
+  }
+}

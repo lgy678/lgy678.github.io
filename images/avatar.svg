@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3c7a60"/>
+      <stop offset="100%" stop-color="#1f4b39"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5d79b"/>
+      <stop offset="100%" stop-color="#d99a52"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="120" fill="url(#bg)"/>
+  <circle cx="120" cy="120" r="102" fill="none" stroke="url(#ring)" stroke-width="3" opacity="0.85"/>
+  <circle cx="120" cy="120" r="88" fill="none" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <path d="M120 34 C142 56 148 78 138 96 C130 110 120 116 120 116 C120 116 110 110 102 96 C92 78 98 56 120 34 Z" fill="#f5d79b" opacity="0.92"/>
+  <path d="M120 116 L120 206" stroke="#f5d79b" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <text x="120" y="176" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="86" font-weight="700" fill="#fff7e6">梁</text>
+</svg>
